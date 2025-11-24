@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="portugues-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Franca Bulls</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header> <!--Cabeçalho-->
+        <img src="imagens/logo.png" alt="Logo do Franca Bulls" class="logo-header">
+    </header>
+
+    <main>
+
+        <h1>Franca Bulls</h1>
+        <h2>Baseboll</h2>
+        <h4>História do Franca Bulls Baseball</h4>
+        <h3>O Franca Bulls nasceu em 20 de janeiro de 2024, fruto da visão e dedicação do seu fundador e CEO, Nicolas Marangone. 
+            A equipe surgiu na cidade de Franca, SP, reconhecida nacionalmente como a capital do calçado e do basquete,
+            mas que agora também abre espaço para o crescimento do baseball.
+            Tudo começou com Nicolas, que frequentava sozinho o espaço do Poli Esportivo de Franca, 
+            onde praticava baseball por paixão. Aos poucos, sua iniciativa atraiu outros amantes da modalidade, 
+            formando uma comunidade unida em torno do esporte. 
+            Com determinação e espírito coletivo, esse grupo foi ganhando forma e identidade, até se consolidar 
+            como o Franca Bulls Baseball, um time que carrega no nome a força e a garra de seus integrantes. 
+            Mais do que um projeto esportivo, o Franca Bulls representa a expansão cultural e esportiva da cidade,
+            mostrando que Franca pode ser também referência no baseball brasileiro.</h3>
+
+        <div>
+            <input type="text" id="busca-input" placeholder="Digite qual posição gostaria de jogar">
+            <button id="botao-busca" onclick="IniciarBusca()">Buscar</button>
+        </div>
+
+        
+
+        <section class="card-container">
+            <!--<article class="card">
+                <h2>Arremessador</h2>
+                <p>(Pitcher):</p>
+                <p>Responsável por lançar a bola ao rebatedor.</p>
+                <p><img src="https://www.esportelandia.com.br/thumbor/jqV-oaHuX5_wDqRrccsWFOcxpPc=/512x288/smart/filters:format(webp)/https%3A%2F%2Fmedia1.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExMnNnajhnYXdvbW13anlxenpmNDg1enNsY3FvYzNucGRuamw5Y2Q4eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw%2FSXbuTDyJEvWNpsjXi0%2Fgiphy.gif" alt="Arremessador de beisebol arremessando uma bola"></p>
+                <a href="https://theplayoffs.news/noticias/noticias/entenda-o-jogo-arremessadores-as-estrelas-do-beisebol/" target="_blank"> Saiba mais</a>
+            </article>
+
+            <article class="card"> 
+                <h2>Receptor</h2>
+                <p>(Catcher):</p>
+                <p>Fica atrás do home plate e recebe os arremessos.</p>
+                <p><img src="https://www.esportelandia.com.br/thumbor/iwIXH-4mS4QFGKcbkJ8aRxiKQpU=/480x270/smart/filters:format(webp)/https%3A%2F%2Fmedia0.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExcXh1bWo0Nml5amd1NWNuc3BhaHk4NmV6N3J5dWc1dTZicGl5NG1kNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw%2Fgzfq5o4xy5IRN2v21A%2Fgiphy.gif"></p>
+                <a href="https://pt.wikipedia.org/wiki/Receptor_%28beisebol%29" target="_blank"> Saiba mais</a>
+            </article>
+
+            <article class="card"> 
+                <h2>Primeira-base</h2>
+                <p>(First baseman):</p>
+                <p>Cobre a primeira base e recebe muitas jogadas defensivas.</p>
+                <p><img src="https://www.esportelandia.com.br/thumbor/edU9vxTWlMVSbog7J26Nma-F6T0=/504x277/smart/filters:format(webp)/https%3A%2F%2Fmedia3.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExaTRudmxvaG41dm43aXVxM2RsNWthczRpd3YzZnVpZjZxeG11aWk3byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw%2FhDDcEBB6aQMpO%2Fgiphy.gif"></p>
+                <a href="https://www.esportelandia.com.br/beisebol/posicoes-do-beisebol/" target="_blank"> Saiba mais</a>
+            </article>
+
+            <article class="card"> 
+                <h2>Segunda-base</h2>
+                <p>(Second baseman):</p>
+                <p>Cobre a segunda base e atua em conjunto com o shortstop.</p>
+                <p><img src="https://www.esportelandia.com.br/thumbor/lbrPSH4A63O86RqyA1xTcT4CHNc=/480x268/smart/filters:format(webp)/https%3A%2F%2Fmedia1.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExMXcwejA2a2J2eHNxdm80Y2t5c3d3Y3RnMmFhbXA1cDc5bXV1dXY0MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw%2FRV3G1GFRnaS8LDl9ms%2Fgiphy.gif"></p>
+                <a href="https://www.esportelandia.com.br/beisebol/posicoes-do-beisebol/" target="_blank"> Saiba mais</a>
+            </article>
+
+            <article class="card"> 
+                <h2>Terceira-base</h2>
+                <p>(Third baseman):</p>
+                <p>Cobre a terceira base, geralmente recebe bolas rebatidas fortes.</p>
+                <p><img src="https://img.mlbstatic.com/mlb-images/image/private/t_16x9/mlb/enb0i7twwzxzcr8clbz1.gif"></p>
+                <a href="https://www.esportelandia.com.br/beisebol/posicoes-do-beisebol/" target="_blank"> Saiba mais</a>
+            </article>
+
+            <article class="card"> 
+                <h2>Interbases</h2>
+                <p>(Shortstop):</p>
+                <p>Posição entre segunda e terceira base, essencial na defesa.</p>
+                <p><img src="https://www.esportelandia.com.br/thumbor/lbrPSH4A63O86RqyA1xTcT4CHNc=/480x268/smart/filters:format(webp)/https%3A%2F%2Fmedia1.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExMXcwejA2a2J2eHNxdm80Y2t5c3d3Y3RnMmFhbXA1cDc5bXV1dXY0MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw%2FRV3G1GFRnaS8LDl9ms%2Fgiphy.gif"></p>
+                <a href="https://www.esportelandia.com.br/beisebol/posicoes-do-beisebol/" target="_blank"> Saiba mais</a>
+            </article>
+
+            <article class="card"> 
+                <h2>Campista esquerdo</h2>
+                <p>(Left fielder):</p>
+                <p>Cobre o campo externo à esquerda.</p>
+                <p><img src="https://www.esportelandia.com.br/thumbor/KAzRtauBI6bgriKSvSddIsQUECI=/480x270/smart/filters:format(webp)/https%3A%2F%2Fwww.esportelandia.com.br%2Fapp%2Fuploads%2F2020%2F12%2Fleft-field.gif"></p>
+                <a href="https://www.esportelandia.com.br/beisebol/posicoes-do-beisebol/" target="_blank"> Saiba mais</a>
+            </article>
+
+            <article class="card"> 
+                <h2>Campista central</h2>
+                <p>(Center fielder):</p>
+                <p>Cobre o campo externo central, precisa de velocidade.</p>
+                <p><img src="https://www.esportelandia.com.br/thumbor/TMbd7YeZOIQU-OpT9ua1HTPOgcI=/480x270/smart/filters:format(webp)/https%3A%2F%2Fmedia2.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExNjRhejM1a3o2N2U1dnJpcjNteGFweWNiczhiaTR3NWt0b3Z2OWg2cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw%2FnvFyuFK2EFaaPJXJ2V%2Fgiphy.gif"></p>
+                <a href="https://www.esportelandia.com.br/beisebol/posicoes-do-beisebol/" target="_blank"> Saiba mais</a>
+            </article>
+
+            <article class="card"> 
+                <h2>Campista direito</h2>
+                <p>(Right fielder):</p>
+                <p>Cobre o campo externo externo à direita.</p>
+                <p><img src="https://www.esportelandia.com.br/thumbor/Hzhze0Bvdvj15e9Lkgji2NyuPhk=/480x270/smart/filters:format(webp)/https%3A%2F%2Fmedia1.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExMzV5YWtlN3Jhc3d1bGc2ZTh2aXZtbmwxb3p4cDd4czRtMmF6YmVmNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw%2FjLq6UfUnuoZsaeeUCk%2Fgiphy.gif"></p>
+                <a href="https://www.esportelandia.com.br/beisebol/posicoes-do-beisebol/" target="_blank"> Saiba mais</a>
+            </article> -->
+
+        </section>
+
+
+
+    </main>
+
+    <footer class="footer"><!---Contatos e redes sociais -->
+        <ul class="footer-links">
+            <li>
+                <a href="https://www.instagram.com/baseball_franca_bulls/" target="_blank" rel="noopener noreferrer">Instagran</a> <!--colocar o instagran aqui entre as aspas -->
+            </li>
+        </ul>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+<!---------------------------------------------------->
+</html>

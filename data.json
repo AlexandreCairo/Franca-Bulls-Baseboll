@@ -1,0 +1,63 @@
+[{"nome" : "Arremessador",
+"Posicao" : "Pitcher" ,
+"descricao" : "Responsável por lançar a bola ao rebatedor" ,
+"gif" : "https://www.esportelandia.com.br/thumbor/jqV-oaHuX5_wDqRrccsWFOcxpPc=/512x288/smart/filters:format(webp)/https%3A%2F%2Fmedia1.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExMnNnajhnYXdvbW13anlxenpmNDg1enNsY3FvYzNucGRuamw5Y2Q4eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw%2FSXbuTDyJEvWNpsjXi0%2Fgiphy.gif",
+"link" : "https://www.esportelandia.com.br/beisebol/posicoes-do-beisebol/"
+ 
+},
+{"nome" : "Receptor",
+"Posicao" : "Catcher" ,
+"descricao" : "Fica atrás do home plate e recebe os arremessos." ,
+"gif" : "https://www.esportelandia.com.br/thumbor/iwIXH-4mS4QFGKcbkJ8aRxiKQpU=/480x270/smart/filters:format(webp)/https%3A%2F%2Fmedia0.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExcXh1bWo0Nml5amd1NWNuc3BhaHk4NmV6N3J5dWc1dTZicGl5NG1kNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw%2Fgzfq5o4xy5IRN2v21A%2Fgiphy.gif",
+"link" : "https://pt.wikipedia.org/wiki/Receptor_%28beisebol%29"
+},
+{"nome" : "Primeira Base",
+"Posicao" : "First Baseman" ,
+"descricao" : "Responsável por defender a primeira base e receber arremessos de outros defensores para eliminar corredores." ,
+"gif" : "https://www.esportelandia.com.br/thumbor/edU9vxTWlMVSbog7J26Nma-F6T0=/504x277/smart/filters:format(webp)/https%3A%2F%2Fmedia3.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExaTRudmxvaG41dm43aXVxM2RsNWthczRpd3YzZnVpZjZxeG11aWk3byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw%2FhDDcEBB6aQMpO%2Fgiphy.gif",
+"link" : "https://pt.wikipedia.org/wiki/Primeira-base"
+},
+{"nome" : "Segunda Base",
+"Posicao" : "Second Baseman" ,
+"descricao" : "Atua entre a primeira e a segunda base, sendo fundamental em jogadas de 'double play' e cobrindo uma grande área." ,
+"gif" : "https://www.esportelandia.com.br/thumbor/lbrPSH4A63O86RqyA1xTcT4CHNc=/480x268/smart/filters:format(webp)/https%3A%2F%2Fmedia1.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExMXcwejA2a2J2eHNxdm80Y2t5c3d3Y3RnMmFhbXA1cDc5bXV1dXY0MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw%2FRV3G1GFRnaS8LDl9ms%2Fgiphy.gif",
+"link" : "https://pt.wikipedia.org/wiki/Segunda-base"
+},
+{"nome" : "Terceira Base",
+"Posicao" : "Third Baseman" ,
+"descricao" : "Defende a terceira base, uma área conhecida como 'hot corner' por receber rebatidas muito fortes e velozes." ,
+"gif" : "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/mlb/enb0i7twwzxzcr8clbz1.gif",
+"link" : "https://pt.wikipedia.org/wiki/Terceira-base"
+},
+{"nome" : "Interbases",
+"Posicao" : "Shortstop" ,
+"descricao" : "Posição entre a segunda e a terceira base, exige grande agilidade, alcance e um braço forte para arremessos longos." ,
+"gif" : "https://www.esportelandia.com.br/thumbor/lbrPSH4A63O86RqyA1xTcT4CHNc=/480x268/smart/filters:format(webp)/https%3A%2F%2Fmedia1.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExMXcwejA2a2J2eHNxdm80Y2t5c3d3Y3RnMmFhbXA1cDc5bXV1dXY0MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw%2FRV3G1GFRnaS8LDl9ms%2Fgiphy.gif",
+"link" : "https://pt.wikipedia.org/wiki/Interbases"
+},
+{"nome" : "Campista Esquerdo",
+"Posicao" : "Left Fielder" ,
+"descricao" : "Patrulha a parte esquerda do campo externo, responsável por capturar bolas rebatidas para essa área." ,
+"gif" : "https://www.esportelandia.com.br/thumbor/KAzRtauBI6bgriKSvSddIsQUECI=/480x270/smart/filters:format(webp)/https%3A%2F%2Fwww.esportelandia.com.br%2Fapp%2Fuploads%2F2020%2F12%2Fleft-field.gif",
+"link" : "https://pt.wikipedia.org/wiki/Jardineiro_(beisebol)"
+},
+{"nome" : "Campista Central",
+"Posicao" : "Center Fielder" ,
+"descricao" : "Cobre a área central do campo externo, geralmente o defensor mais rápido e com melhor leitura de trajetória da bola." ,
+"gif" : "https://www.esportelandia.com.br/thumbor/TMbd7YeZOIQU-OpT9ua1HTPOgcI=/480x270/smart/filters:format(webp)/https%3A%2F%2Fmedia2.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExNjRhejM1a3o2N2U1dnJpcjNteGFweWNiczhiaTR3NWt0b3Z2OWg2cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw%2FnvFyuFK2EFaaPJXJ2V%2Fgiphy.gif",
+"link" : "https://pt.wikipedia.org/wiki/Jardineiro_central"
+},
+{"nome" : "Campista Direito",
+"Posicao" : "Right Fielder" ,
+"descricao" : "Defende o campo externo direito e é conhecido por ter um dos braços mais fortes da equipe para arremessos longos." ,
+"gif" : "https://www.esportelandia.com.br/thumbor/Hzhze0Bvdvj15e9Lkgji2NyuPhk=/480x270/smart/filters:format(webp)/https%3A%2F%2Fmedia1.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExMzV5YWtlN3Jhc3d1bGc2ZTh2aXZtbmwxb3p4cDd4czRtMmF6YmVmNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw%2FjLq6UfUnuoZsaeeUCk%2Fgiphy.gif",
+"link" : "https://en.wikipedia.org/wiki/Right_fielder"
+},
+{"nome" : "Rebatedor",
+"Posicao" : "Rebater a bola" ,
+"descricao" : "O rebatedor tenta acertar a bola lançada pelo arremessador adversário usando o bastão." ,
+"gif" : "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2ZoZnFxYXpic2JlZDQ4a2RtdThpOTMyd3pudGY2czh1cGxuYmVveCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5gxF40vy6sycn604Qj/giphy.gif",
+"link" : "https://euquerosabertudo.com/saude/qual-a-funo-do-rebatedor-de-beisebol.html"
+}
+
+]
